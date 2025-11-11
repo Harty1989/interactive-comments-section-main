@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap");
+
+@theme {
+  --color-purple-600: hsl(238, 40%, 52%);
+  --color-pink-400: hsl(358, 79%, 66%);
+  --color-purple-200: hsl(239, 57%, 85%);
+  --color-pink-200: hsl(357, 100%, 86%);
+
+  --color-grey-800: hsl(212, 24%, 26%);
+  --color-grey-500: hsl(211, 10%, 45%);
+  --color-grey-100: hsl(223, 19%, 93%);
+  --color-grey-50: hsl(228, 33%, 97%);
+  --color-white: hsl(0, 100%, 100%);
+
+  --font-rubik: "Rubik", sans-serif;
+  --text-base: 16px;
+}
+
+.comment-container {
+  @apply my-3 mr-3 p-3 border border-grey-100 bg-white rounded-md shadow-sm;
+}
+
+.comment-container p {
+  @apply text-grey-500 text-sm my-4;
+}
+
+.profile-container {
+  @apply flex flex-row gap-3 sm:ml-14 sm:mt-2;
+}
+
+.profile-container img {
+  @apply h-8;
+}
+
+.profile-container h1 {
+  @apply font-semibold;
+}
+
+.profile-container h2 {
+  @apply text-grey-800;
+}
+
+.button-container {
+  @apply flex justify-between;
+}
+
+.button-score {
+  @apply sm:hidden flex justify-center items-center gap-3 w-fit bg-gray-200 font-bold text-purple-600 rounded-md px-3 py-1;
+}
+
+.mobile-btns {
+  @apply sm:hidden flex flex-row items-start justify-center text-purple-600 font-bold;
+}
+
+.button-score-mobile {
+  @apply flex  gap-2 px-2 py-1 rounded-md bg-gray-200;
+}
+
+.button-replay {
+  @apply flex items-center gap-2 whitespace-nowrap text-purple-600
+  sm:hidden;
+}
+
+.button-score-desktop {
+  @apply max-sm:hidden flex flex-col items-center gap-3 w-fit bg-gray-200 font-bold text-purple-600 rounded-md px-3 py-4 mb-4;
+}
+
+.button-replay img {
+  @apply w-4 h-4;
+}
+
+.button img {
+  @apply w-4 h-4;
+}
+
+.button-replay span {
+  @apply text-purple-600 font-bold text-xs;
+}
+
+textarea {
+  resize: none;
+}
+
+.profile-container .button-replay {
+  @apply flex ml-auto max-sm:hidden;
+}
+
+img:hover,
+button,
+textarea {
+  @apply cursor-pointer hover:opacity-40  transition-opacity duration-300;
+}
